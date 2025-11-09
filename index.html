@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weed Clicker - Idle Crime Empire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Weed Clicker 🌿</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Weed:</span>
+                    <span id="weed-count" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Money:</span>
+                    <span id="money-count" class="stat-value">$0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Per Second:</span>
+                    <span id="per-second" class="stat-value">0/s</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-area">
+                <div class="click-section">
+                    <button id="weed-button" class="weed-button">
+                        <span class="weed-icon">🌿</span>
+                    </button>
+                    <div id="click-effect"></div>
+                    <div class="click-info">
+                        <p>Click to harvest weed!</p>
+                        <p class="click-power">+<span id="click-power">1</span> per click</p>
+                    </div>
+                </div>
+
+                <div class="upgrades-section">
+                    <h2>🏢 Crime Empire</h2>
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="generators">Generators</button>
+                        <button class="tab-btn" data-tab="upgrades">Upgrades</button>
+                    </div>
+
+                    <div id="generators" class="tab-content active">
+                        <div class="upgrade-list" id="generator-list">
+                            <!-- Generators will be added dynamically -->
+                        </div>
+                    </div>
+
+                    <div id="upgrades" class="tab-content">
+                        <div class="upgrade-list" id="upgrade-list">
+                            <!-- Upgrades will be added dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="save-btn" class="action-btn">💾 Save Game</button>
+            <button id="reset-btn" class="action-btn danger">🗑️ Reset</button>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
